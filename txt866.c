@@ -19,7 +19,7 @@ int main(int argc, char *argv[])
  switch (argc)
  {
   case 1:
-  show_message("You must give an input file name and an output file name as the command-line arguments");
+  show_error("You must give an input file name and an output file name as the command-line arguments");
   exit(COMMAND_LINE_ARGUMENTS_ERROR);
   break;
   case 2:
@@ -42,8 +42,8 @@ int main(int argc, char *argv[])
 void show_intro()
 {
  putchar('\n');
- puts("TXT866 2.2.9");
- puts("The Windows-1251 to DOS-866 code page converter by Popov Evgeniy Alekseyevich,2010-2026 years");
+ puts("TXT866 2.3");
+ puts("The Windows-1251 to DOS-866 code page converter by Popov Evgeniy Alekseyevich,2010-2027 years");
  puts("This software is distributed under the GNU GENERAL PUBLIC LICENSE (version 2 or later) terms");
 }
 
